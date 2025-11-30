@@ -1,0 +1,26 @@
+{
+  "submissions": [
+    { "id": 1, "name": "Rear Naked Choke", "type": "choke", "target_area": "neck", "gi": false },
+    { "id": 2, "name": "Armbar", "type": "joint lock", "target_area": "arm", "gi": true },
+    { "id": 3, "name": "Triangle Choke", "type": "choke", "target_area": "neck", "gi": true },
+    { "id": 4, "name": "Kimura", "type": "joint lock", "target_area": "shoulder", "gi": false },
+    { "id": 5, "name": "Guillotine", "type": "choke", "target_area": "neck", "gi": false },
+    { "id": 6, "name": "Omoplata", "type": "joint lock", "target_area": "shoulder", "gi": true },
+    { "id": 7, "name": "Ezekiel Choke", "type": "choke", "target_area": "neck", "gi": true },
+    { "id": 8, "name": "Ankle Lock", "type": "joint lock", "target_area": "ankle", "gi": false },
+    { "id": 9, "name": "Bow and Arrow Choke", "type": "choke", "target_area": "neck", "gi": true },
+    { "id": 10, "name": "Heel Hook", "type": "joint lock", "target_area": "knee", "gi": false }
+  ],
+  "positions": [
+    { "id": 1, "name": "Mount", "control_level": "high", "points": 4 },
+    { "id": 2, "name": "Closed Guard", "control_level": "medium", "points": 0 },
+    { "id": 3, "name": "Side Control", "control_level": "high", "points": 3 },
+    { "id": 4, "name": "North South", "control_level": "medium", "points": 2 },
+    { "id": 5, "name": "Back Control", "control_level": "high", "points": 4 },
+    { "id": 6, "name": "Half Guard", "control_level": "low", "points": 0 },
+    { "id": 7, "name": "De La Riva", "control_level": "low", "points": 0 },
+    { "id": 8, "name": "Turtle", "control_level": "medium", "points": 0 },
+    { "id": 9, "name": "Knee on Belly", "control_level": "medium", "points": 2 },
+    { "id": 10, "name": "Open Guard", "control_level": "low", "points": 0 }
+  ]
+}
